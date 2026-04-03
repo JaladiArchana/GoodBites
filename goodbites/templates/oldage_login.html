@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Oldage-home/Orphanage Login</title>
+    <link rel="stylesheet" href="../static/css/rest_login.css">
+</head>
+<body>
+  <div class="title">Goodbites:Giving Leftovers A Second Chance :) </div>
+    <div style="clear: both;"></div>
+    <a href="/login"><button class="back">⬅️</button></a>
+    <h1 class="head">Oldage-home/Orphanage Login</h1>
+    <div class="login1">
+      <form action="/oldage_login" method="post">
+
+        <label for="name">Name of Organization:</label>
+        <input type="text" name="organization_name" id="name" placeholder="Organization name" required><br><br>
+        <label for="username">Username:</label>
+        <input type="text" name="username" id="username" placeholder="Enter Username" required><br><br>
+        <label for="password">password:</label>
+        <input type="password" name="password" id="password" placeholder="Enter password" required><br><br>
+        <button type="submit" onclick="login()">Login</button><br><br>
+        <p>Don't have an account? <a href="/">Register</a></p>
+      </form>
+    </div>
+    <div class="footer">
+      <p>@Goodbites|All rights reserved.</p>     
+     </div>
+ <script>
+    function login() {
+      alert("Login Successfully..! Welcome to Organization Dashboard");
+    }
+  </script>
+ </script>
+
+    
+
+
+</body>
+</html>

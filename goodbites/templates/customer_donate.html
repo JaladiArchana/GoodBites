@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <link rel="stylesheet" href="../static/css/postfood.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <title>Post Food</title>
+  
+
+    
+</head>
+<body>
+    <div class="title">Goodbites:Giving Leftovers A Second Chance :) </div>
+    <div style="clear: both;"></div>
+    <div class="nav-div">
+        <ul class="list">
+            <a href="../templates/rest_home.html"><li>Home</li></a>
+            <a href="../templates/postfood.html"> <li>Post Food</li></a>
+            <a href="../templates/view_food.html"><li>View Food</li></a>
+            <a href="../templates/view_orders.html"><li>View Orders</li></a>
+            
+            <a href="../templates/register.html"><i class="fa-solid fa-arrow-right-from-bracket" style="color: #47cda4;float:right;margin:0% 5% 0% 0%;font-size:xx-large;"></i></a>
+   
+        </ul>
+    </div>
+    
+  <h1 class="head">Post Food</h1>
+  <a href="/postfood"><button style="float: left;font-size:x-large;width:5%;border-radius: 50%;padding:1% 0% 1% 0%;background-color: #A7C4A0;" class="back">⬅️</button></a>
+  <p style="margin: 0% 0% 0% 43%;font-weight: bold;font-size: larger;">Donate Food and Get Points</p>
+  <div class="container">
+    <form action="/customer_donate" method="POST" enctype="multipart/form-data">
+        <label for="restaurant-name">Restaurant Name:</label>
+        <input type="text" id="restaurant_name" name="restaurant_name" required><br>
+    
+        <label for="donator-name">Donator Name:</label>
+        <input type="text" id="donator_name" name="donator_name" required><br>
+    
+        <label for="phno">Phone Number:</label>
+        <input type="text" id="phno" name="phno" required><br>
+    
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br>
+    
+        <label for="food-type">Food Type:</label>
+        <input type="text" id="food_type" name="food_type" required><br>
+    
+        <label for="food-name">Food Name:</label>
+        <input type="text" id="food_name" name="food_name" required><br>
+    
+        <label for="food-quantity">Food Quantity:</label>
+        <input type="text" id="food_quantity" name="food_quantity" required><br>
+    
+        <label for="description">Description:</label>
+        <textarea id="description" name="description" required></textarea><br>
+    
+        <label for="expire-date">Expire Date:</label>
+        <input type="date" id="expire_date" name="expire_date" required><br>
+    
+        <label for="expire-time">Expire Time:</label>
+        <input type="time" id="expire_time" name="expire_time" required><br>
+    
+        <label for="food-image">Food Image:</label>
+        <input type="file" id="food_image" name="food_image" required><br>
+    
+        <button type="submit" onclick="customer()">Donate Food</button>
+    </form>
+</div>
+  <div class="footer">
+    <p>@Goodbites|All rights reserved.</p>     
+</div>
+<script>
+    function customer(){
+        alert("Food Posted Successfully..!")
+    }
+</script>
+</body>
+</html>

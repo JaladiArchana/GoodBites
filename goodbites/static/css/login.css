@@ -1,0 +1,130 @@
+body{
+    background-color:#cffac7;
+}
+
+.title{
+    float: left;
+    width: 100%;
+    text-align: center;
+    background-color: #A7C4A0;
+
+
+    
+    padding: 1% 0% 1% 0%;
+    font-size:xx-large;
+    color: #000;
+}
+.head{
+    float: left;
+    width: 100%;
+    text-align: center;
+    color: #000;
+    text-decoration: underline;
+}
+.btn{
+    float: left;
+    width: 50%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 2);
+    padding: 8% 0% 8% 0%;
+    margin: 5% 25% 5% 25%;
+    text-align: center;
+    background-color:#F1F0E2;
+    border-radius: 2%;
+}
+.sub-head{
+    text-align: center;
+    text-decoration: dashed;
+    color: #000;
+    font-size:x-large;
+    margin: 2% 0% 0% 0%;
+}
+.btn-1{
+    float: left;
+    width:28%;
+    padding: 3% 0% 3% 0%;
+    margin: 0% 0% 0% 18%;
+    background-color: #A7C4A0;
+    color: black;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 2);
+    font-size: medium;
+    font-weight:bold;
+}
+.btn-2{
+    float: left;
+    width:28%;
+    padding: 3% 0% 3% 0%;
+    margin: 0% 0% 0% 10%;
+    background-color:  #A7C4A0;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 2);
+    color: black;
+    font-size: medium;
+    font-weight: bold;
+}
+.btn-1:hover{
+    background-color:#94be8a;
+}
+.btn-2:hover{
+    background-color:#94be8a;
+}
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.btn-1, .btn-2 {
+    animation: pulse 2s infinite;
+}
+
+.btn-1:hover, .btn-2:hover {
+    animation: none; /* Stop the pulse animation on hover */
+}
+.footer{
+    float: left;
+    width: 100%;
+    background-color:#A7C4A0 ;
+    text-align: center;
+    color: #000;
+    padding: 0%;
+    margin: 9% 0% 0% 0%;
+}
+/* Animation for the Login heading */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Animation for the Choose One To Login subheading */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Apply animations to the headings */
+.head {
+    animation: fadeInDown 1s ease-out;
+}
+
+.sub-head {
+    animation: fadeInUp 1s ease-out 0.5s; /* Delayed start */
+    opacity: 0; /* Start invisible */
+    animation-fill-mode: forwards; /* Retain final state */
+}

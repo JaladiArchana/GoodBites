@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <link rel="stylesheet" href="../static/css/postfood.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <title>Post Food</title>
+    
+</head>
+<body>
+    <div class="title">Goodbites:Giving Leftovers A Second Chance :) </div>
+    <div style="clear: both;"></div>
+    <div class="nav-div">
+        <ul class="list">
+            <a href="/rest_home"><li>Home</li></a>
+            <a href="/postfood"> <li>Post Food</li></a>
+            <a href="/view_food"><li>View Food</li></a>
+            <a href="/view_orders"><li>View Orders</li></a>
+    
+            <a href="/"><i class="fa-solid fa-arrow-right-from-bracket" style="color: #47cda4;float:right;margin:0% 5% 0% 0%;font-size:xx-large;"></i></a>
+   
+        </ul>
+    </div>
+    
+  <h1 class="head">Post Food</h1>
+  <a href="/customer_donate"><button  class="cust_donate" type="button">Customer Donation</button></a>
+  <div style="margin-left: 28%;" class="container">
+    <form action="/postfood" method="POST" enctype="multipart/form-data">
+
+        <label for="restaurant-name">Restaurant Name:</label>
+        <input type="text" id="restaurant_name" name="restaurant_name" required><br><br>
+        
+        <label>Food Type:</label>
+        <label><input type="radio" name="food_type" value="veg" required> Veg</label>
+        <label><input type="radio" name="food_type" value="non-veg"> Non-Veg</label>
+        <label><input type="radio" name="food_type" value="both"> Both</label><br><br>
+                
+        <label for="food_name">Food Name:</label>
+        <input type="text" id="food_name" name="food_name" required><br><br>
+
+        <label for="food_quantity">Food Quantity:</label>
+        <input type="number" id="food_quantity" name="food_quantity" required><br><br>
+
+    
+        <label for="description">Description:</label>
+        <textarea id="description" name="description" rows="4" required></textarea><br><br>
+            
+        <label for="expire-date">Expire Date:</label>
+        <input type="date" id="expire_date" name="expire_date" required><br><br>
+
+        <label for="expire-time">Expire Time:</label>
+        <input style="width: 50%;" type="time" id="expire_time" name="expire_time" required><br><br>
+
+        <label for="price">Price:</label>
+        <input type="number" id="price" name="price" placeholder="price(INR ₹)"><br><br>
+            
+        <label for="food-image">Upload Food Image:</label>
+        <input type="file" id="food_image" name="food_image" accept="image/*" required><br><br>
+        
+        <button type="submit" onclick="postFood()">Submit</button>
+    </form>
+  </div>
+  <div class="footer">
+    <p>@Goodbites|All rights reserved.</p>     
+</div>
+<script>
+   function postFood() {
+        alert("Food posted successfully..!");
+    }
+</script>
+</body>
+</html>

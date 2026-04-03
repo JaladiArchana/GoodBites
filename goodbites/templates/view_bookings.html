@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <link rel="stylesheet" href="../static/css/view_bookings.css">
+    <title>Bookings</title>
+</head>
+<body>
+    <div class="title">Goodbites:Giving Leftovers A Second Chance :) </div>
+    <div style="clear: both;"></div>
+    <div class="nav-div">
+        <ul class="list">
+            <a href="/orph_home"><li>Home</li></a>
+            <a href="/available_food"><li>Available Food</li></a>
+            <a href="/view_bookings"><li>View Bookings</li></a>
+            
+
+            
+            <a href="/"><i class="fa-solid fa-arrow-right-from-bracket" style="color: #47cda4;float:right;margin:0% 5% 0% 0%;font-size:xx-large;"></i></a>
+   
+        </ul>
+    </div>
+    <p style="text-align: center;font-weight: bolder;font-size: xx-large;text-decoration: underline;">Your Orders</p>
+    
+    <div class="food-container">
+        {% for food in bookings %}
+        <div class="food-card">
+            <img src="/static/images/{{ food.food_image }}" alt="Food Image">
+            <h2>{{ food.food_name }}</h2>
+            <p><strong>Type:</strong> {{ food.food_type }}</p>
+            <p><strong>Quantity:</strong> {{ food.food_quantity }}</p>
+            <p><strong>Description:</strong> {{ food.description }}</p>
+            <p><strong>Expires:</strong> {{ food.expire_date }} at {{ food.expire_time }}</p>
+            <p><strong>Price:</strong> ₹{{ food.price }}</p>
+            <p><strong>Ordered On:</strong> {{ food.order_date }}</p>
+            <form action="/cancel_order/{{ food.id }}" method="POST" onsubmit="return confirm('Are you sure you want to cancel this order?');">
+                <button class="cancel-btn" type="submit">Cancel Order</button>
+            </form>
+        </div>
+        {% endfor %}
+    </div>
+
+
+
+
+    <div class="footer" style="margin-top: 38%;">
+        <p>@Goodbites|All rights reserved.</p>     
+    </div>
+   
+
+</body>
+</html>

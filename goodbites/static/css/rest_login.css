@@ -1,0 +1,99 @@
+body {
+    background-color: #cffac7;
+}
+
+.title {
+    float: left;
+    width: 100%;
+    text-align: center;
+    background-color: #A7C4A0;
+    padding: 1% 0% 1% 0%;
+    font-size: xx-large;
+    color: black;
+}
+
+.head {
+    float: left;
+    width: 100%;
+    text-align: center;
+    color: #000;
+    text-decoration: underline;
+}
+
+.login1 {
+    float: left;
+    width: 60%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 1);
+    text-align: center;
+    padding: 5% 0% 5% 0%;
+    margin: 1% 20% 0% 20%;
+    background-color: #F1F0E2;
+    color: black;
+    font-size: larger;
+    font-weight: bold;
+}
+
+.login1 input {
+    width: 30%;
+    border: 2px solid black;
+    border-radius: 8px;
+    padding: 1% 0% 1% 0%;
+    text-align: center;
+    font-size: medium;
+    font-weight: 300;
+    transition: all 0.3s ease; /* Smooth transition for all properties */
+}
+
+/* Animation when input is focused */
+.login1 input:focus {
+    border-color: #79a36f; /* Change border color */
+    box-shadow: #79a36f(104, 158, 184, 0.5); /* Add a glow effect */
+    transform: scale(1.05); /* Slightly scale up the input */
+    outline: none; /* Remove default outline */
+}
+
+.login1 button {
+    float: left;
+    width: 20%;
+    margin: 0% 0% 0% 40%;
+    padding: 2% 0% 2% 0%;
+    border: 1px solid black;
+    font-size: large;
+    font-weight: bold;
+    background-color: #A7C4A0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 1);
+    color: white;
+    transition: all 0.3s ease; /* Smooth transition for button */
+}
+
+/* Button hover animation */
+.login1 button:hover {
+    background-color: #94be8a; /* Change background color */
+    box-shadow: #79a36f; /* Add glow effect */
+    transform: scale(1.05); /* Slightly scale up the button */
+}
+
+/* Button click animation */
+.login1 button:active {
+    transform: scale(0.95); /* Slightly scale down the button */
+}
+
+.back {
+    float: left;
+    width: 5%;
+    padding: 1% 0% 1% 0%;
+    border-radius: 55%;
+    font-size: x-large;
+    margin: 1% 0% 0% 1%;
+    background-color: #A7C4A0;
+}
+
+.footer {
+    float: left;
+    width: 100%;
+    background-color: #A7C4A0;
+    text-align: center;
+    color: black;
+    padding: 0%;
+    margin: 9% 0% 0% 0%;
+}

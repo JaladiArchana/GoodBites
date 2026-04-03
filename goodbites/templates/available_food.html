@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../static/css/available_food.css">
+    <title>Available Food</title>
+</head>
+
+<body>
+    <!-- Title Section -->
+    <div class="title">Goodbites: Giving Leftovers A Second Chance :) </div>
+    <div style="clear: both;"></div>
+
+    <!-- Navigation Bar -->
+    <div class="nav-div">
+        <ul class="list">
+            <a href="/orph_home"><li>Home</li></a>
+           
+            <a href="/available_food"><li>Available Food</li></a>
+            <a href="/view_bookings"><li>View Bookings</li></a>
+            <a href="/"><i class="fa-solid fa-arrow-right-from-bracket" style="color: #47cda4;float:right;margin:0% 5% 0% 0%;font-size:xx-large;"></i></a>
+        </ul>
+    </div>
+    <div class="food-container">
+        {% for food in food_items %}
+        <div class="food-card">
+            <img src="/static/images/{{ food.food_image }}" alt="Food Image">
+            <h2>{{ food.food_name }}</h2>
+            <p><strong>Type:</strong> {{ food.food_type }}</p>
+            <p><strong>Quantity:</strong> {{ food.food_quantity }}</p>
+            <p><strong>Restaurant:</strong> {{ food.restaurant_name }}</p>
+            <p><strong>Description:</strong> {{ food.description }}</p>
+            <p><strong>Expires:</strong> {{ food.expire_date }} at {{ food.expire_time }}</p>
+            <p><strong>Price:</strong> ₹{{ food.price }}</p>
+            <a href="/order_food/{{ food.id }}">
+                <button class="order-btn" onclick="order()">Order Now</button>
+            </a>
+        </div>
+        {% endfor %}
+    </div>
+    
+
+    <!-- Footer Section -->
+    <div class="footer">
+        <p>@Goodbites | All rights reserved.</p>     
+    </div>
+<script>
+    function order() {
+        alert("Order Placed Successfully..!");
+    }
+</script>
+</script>
+</body>
+</html>
